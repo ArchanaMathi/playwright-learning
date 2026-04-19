@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+
+# playwright output
+test-results/
+playwright-report/
+blob-report/
+
+# environment files
+.env
+.env.*
+
+# logs
+logs
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# cache
+.cache/
+
+# coverage
+coverage/
